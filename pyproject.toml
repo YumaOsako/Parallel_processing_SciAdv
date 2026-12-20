@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=64.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "predictive-alignment-rnn"
+version = "0.1.0"
+description = "Predictive Alignment and BPTT full-rank RNN models (Osako & Asabuki, Sci. Adv., 2026)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.23",
+    "scipy>=1.10",
+    "numba>=0.58",
+    "torch>=1.13",
+    "scikit-learn>=1.2",
+    "matplotlib>=3.7",
+    "seaborn>=0.12",
+    "tqdm>=4.65",
+    "ipywidgets>=8.0",
+    "ipykernel>=6.25",
+    "jupyterlab>=4.0",
+]
+
+[tool.setuptools]
+py-modules = ["BPTT"]
