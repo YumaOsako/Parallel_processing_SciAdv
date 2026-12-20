@@ -6,7 +6,6 @@ Code for training and evaluating the Predictive Alignment RNN and Full-Rank BPTT
 
 - `BPTT.py` — Full-rank continuous-time RNN (`FullRankRNN`) and BPTT training utilities (`train`, `loss_mse`, `accuracy_general`).
 - `train_models.ipynb` — Streamlined notebook for training and comparing Predictive Alignment (orthogonal / shared feedback) and BPTT RNNs.
-- `parallel.ipynb` — Full experiment notebook including the feedback-angle sweep and analysis.
 - `pyproject.toml` — Python package metadata and dependencies for `pip install -e .`.
 - `environment.yml` — Conda environment definition.
 
